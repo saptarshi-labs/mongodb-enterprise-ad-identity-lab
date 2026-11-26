@@ -1,0 +1,40 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.tfstate.lock.info
+
+# Secrets, keys and certificates
+*.keytab
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+*.p12
+*.csr
+keyfile*
+.env
+*.secret
+
+# Raw, unredacted evidence (only redacted copies go in evidence/)
+evidence-raw/
+
+# Personal notes (may contain subscription IDs, emails and other private values)
+Importent_command
+
+# Office temporary lock files
+~$*
+
+# Local editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
